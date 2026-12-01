@@ -1,0 +1,25 @@
+# Data berat (Orthophoto XYZ Tiles & Foto Panorama 360°)
+02_ORTHOPHOTO/
+03_PANORAMA/
+
+# Referensi ekspor lama QGIS2Web (opsional jika ada)
+00_SELURUH_HASIL_QGIS2WEB/
+
+# Dokumen, video pengujian, proyek QGIS, arsip, & raster mentah
+*.docx
+*.mp4
+*.webm
+*.qgz
+*.qgs
+*.zip
+*.tif
+*.tiff
+*.ecw
+
+# File sistem & environment Python
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
